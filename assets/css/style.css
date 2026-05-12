@@ -1,0 +1,282 @@
+/* assets/css/style.css - Wireframe/Balsamiq Theme */
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { 
+    font-family: 'Comic Neue', 'Comic Sans MS', cursive; 
+    background: #ffffff; 
+    color: #000000; 
+    min-height: 100vh;
+}
+
+/* LAYOUT */
+.layout { 
+    max-width: 900px; 
+    margin: 0 auto; 
+    padding: 20px;
+}
+
+/* TOP NAVIGATION */
+.top-nav {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #000;
+    padding-bottom: 10px;
+}
+.nav-item {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    padding: 5px 10px;
+    border: 2px solid transparent;
+}
+.nav-item:hover {
+    border-bottom: 2px solid #000;
+}
+.nav-item.active {
+    border: 2px solid #000;
+    border-radius: 5px;
+    background: #f0f0f0;
+}
+
+/* HEADER SECTION (Like Browser Window) */
+.browser-frame {
+    border: 2px solid #000;
+    border-radius: 8px;
+    background: #fff;
+    min-height: 600px;
+    position: relative;
+    padding-bottom: 30px;
+    margin-bottom: 40px;
+}
+.browser-top {
+    border-bottom: 2px solid #000;
+    background: #eee;
+    padding: 8px 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+.browser-url {
+    background: #fff;
+    border: 2px solid #000;
+    border-radius: 15px;
+    padding: 4px 15px;
+    flex: 1;
+    font-size: 13px;
+}
+.page-content {
+    padding: 30px;
+}
+
+/* PAGE HEADER */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+.page-titles h1 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.page-titles p {
+    font-size: 14px;
+}
+.btn-primary, .btn-secondary, .btn-save, .btn-edit, .btn-hapus {
+    font-family: inherit;
+    background: #fff;
+    border: 2px solid #000;
+    border-radius: 8px;
+    padding: 8px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #000;
+    text-decoration: none;
+}
+.btn-primary:hover, .btn-secondary:hover, .btn-save:hover {
+    background: #eee;
+}
+
+/* STATS */
+.stats-container {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+.stat-box {
+    border: 2px solid #000;
+    padding: 15px;
+    border-radius: 5px;
+    flex: 1;
+}
+.stat-box legend {
+    font-size: 14px;
+    font-weight: bold;
+    padding: 0 5px;
+}
+.stat-box .value {
+    font-size: 24px;
+    text-align: center;
+}
+
+/* SEARCH */
+.search-bar {
+    display: flex;
+    background: #ddd;
+    border: 2px solid #000;
+    padding: 10px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+.search-label {
+    border: 2px solid #000;
+    background: #fff;
+    padding: 8px 15px;
+    font-weight: bold;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+.search-input {
+    flex: 1;
+    border: 2px solid #000;
+    padding: 8px 10px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid #000;
+}
+th, td {
+    border: 2px solid #000;
+    padding: 10px;
+    text-align: left;
+    font-size: 14px;
+}
+th {
+    background: #f5f5f5;
+    font-weight: bold;
+}
+.action-btns {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+}
+.btn-edit, .btn-hapus {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+/* CARDS (For Ruangan) */
+.room-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.room-card {
+    border: 2px solid #000;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.room-card-header h3 {
+    font-size: 16px;
+    font-weight: bold;
+}
+.room-card-body {
+    border: 2px solid #000;
+    padding: 10px;
+    min-height: 80px;
+}
+.room-card-footer {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* MODAL */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 200;
+    align-items: center;
+    justify-content: center;
+}
+.modal-box {
+    background: #fff;
+    border: 2px solid #000;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 5px;
+    box-shadow: 10px 10px 0px rgba(0,0,0,0.2);
+}
+.modal-hdr {
+    padding: 15px 20px;
+    border-bottom: 2px solid #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.modal-hdr h2 {
+    font-size: 18px;
+    font-weight: bold;
+}
+.modal-close {
+    background: transparent;
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: inherit;
+}
+.modal-body {
+    padding: 20px;
+}
+.form-group {
+    margin-bottom: 15px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+.form-group input, .form-group select, .form-group textarea {
+    width: 100%;
+    border: 2px solid #000;
+    padding: 8px;
+    font-family: inherit;
+    font-size: 14px;
+}
+.form-group input:disabled {
+    background: #ddd;
+}
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+.modal-ftr {
+    padding: 15px 20px;
+    border-top: 2px solid #000;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+/* ALERTS */
+.toast-wrap { position:fixed; top:20px; right:20px; z-index:999; display:flex; flex-direction:column; gap:10px; }
+.toast { background:#fff; border:2px solid #000; padding:15px; font-weight:bold; box-shadow:5px 5px 0px rgba(0,0,0,1); }
